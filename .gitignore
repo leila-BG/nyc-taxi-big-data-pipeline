@@ -1,0 +1,8 @@
+.venv/
+data/*.parquet
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+spark-warehouse/
+metastore_db/
+derby.log
