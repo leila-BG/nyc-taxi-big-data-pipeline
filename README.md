@@ -14,3 +14,4 @@ jupyter notebook atelier_pyspark_nyc_taxi.ipynb
 ```
 Si le téléchargement automatique échoue, placez manuellement `yellow_tripdata_2025-01.parquet`
 et `taxi_zone_lookup.csv` (source : NYC TLC Trip Record Data) dans `data/`.
+# nyc-taxi-big-data-pipeline
